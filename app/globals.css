@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "@fontsource-variable/vazirmatn";
+
+@theme {
+  --font-sans: "Vazirmatn Variable", Tahoma, sans-serif;
+}
